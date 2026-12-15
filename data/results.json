@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-14 10:03:51 UTC",
+  "last_updated": "2026-12-15 16:06:20 UTC",
   "source": "check4d.org + Singapore Pools",
   "toto": [
+    {
+      "draw": "4243",
+      "date": "14-12-2026",
+      "numbers": [
+        7,
+        9,
+        17,
+        18,
+        45,
+        49
+      ],
+      "additional": 2
+    },
     {
       "draw": "4242",
       "date": "10-12-2026",
